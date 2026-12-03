@@ -1,6 +1,20 @@
 {
   "announcements": [
     {
+      "id": 1659,
+      "platform": "shopee",
+      "title": "Novos canais logísticos Inhouse Locker (90029 e 90031) -  26/01/2027",
+      "url": "https://open.shopee.com/announcements/1659",
+      "createdAt": 1796234319
+    },
+    {
+      "id": 1635,
+      "platform": "shopee",
+      "title": "[IMPORTANTE] Otimização da Consulta de Pedidos da Open API Durante Campanhas",
+      "url": "https://open.shopee.com/announcements/1635",
+      "createdAt": 1796223473
+    },
+    {
       "id": 1657,
       "platform": "shopee",
       "title": "Significant OpenAPI Updates to Order and Product",
