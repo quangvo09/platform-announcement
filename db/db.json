@@ -1,6 +1,20 @@
 {
   "announcements": [
     {
+      "id": 1660,
+      "platform": "shopee",
+      "title": "[BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.",
+      "url": "https://open.shopee.com/announcements/1660",
+      "createdAt": 1796306981
+    },
+    {
+      "id": "6b114b2e57c8d602ded85fbf",
+      "platform": "tiktok",
+      "title": "Analytics API Changelog | Product Performance and Creator Open IDs",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b114b2e57c8d602ded85fbf",
+      "createdAt": 1796295549
+    },
+    {
       "id": 1659,
       "platform": "shopee",
       "title": "Novos canais logísticos Inhouse Locker (90029 e 90031) -  26/01/2027",
