@@ -1,6 +1,34 @@
 {
   "announcements": [
     {
+      "id": 1663,
+      "platform": "shopee",
+      "title": "[Ação Necessária] Revise Dados Comerciais e de Contato na Shopee Open Platform",
+      "url": "https://open.shopee.com/announcements/1663",
+      "createdAt": 1796387023
+    },
+    {
+      "id": 1662,
+      "platform": "shopee",
+      "title": "Significant OpenAPI Updates to Open Platform, Order and Payment",
+      "url": "https://open.shopee.com/announcements/1662",
+      "createdAt": 1796378080
+    },
+    {
+      "id": 1661,
+      "platform": "shopee",
+      "title": "[Action Required] Review Business & Contact Information on Shopee Open Platform",
+      "url": "https://open.shopee.com/announcements/1661",
+      "createdAt": 1796374519
+    },
+    {
+      "id": "6b12968baff98002d7758af2",
+      "platform": "tiktok",
+      "title": "API Changelog｜Shop Performance Score & Product Score",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b12968baff98002d7758af2",
+      "createdAt": 1796380458
+    },
+    {
       "id": 1660,
       "platform": "shopee",
       "title": "[BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.",

@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Fri, 04 Dec 2026 06:55:53 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 15:34:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -17,6 +17,46 @@
         <category>shopee</category>
         <category>tiktok</category>
         <category>lazada</category>
+        <item>
+            <title><![CDATA[[SHOPEE] - [Ação Necessária] Revise Dados Comerciais e de Contato na Shopee Open Platform]]></title>
+            <link>https://open.shopee.com/announcements/1663</link>
+            <guid>https://open.shopee.com/announcements/1663</guid>
+            <pubDate>Fri, 04 Dec 2026 12:23:43 GMT</pubDate>
+            <description><![CDATA[[Ação Necessária] Revise Dados Comerciais e de Contato na Shopee Open Platform]]></description>
+            <content:encoded><![CDATA[[Ação Necessária] Revise Dados Comerciais e de Contato na Shopee Open Platform]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[TIKTOK] - API Changelog｜Shop Performance Score & Product Score]]></title>
+            <link>https://partner.tiktokshop.com/docv2/page/6b12968baff98002d7758af2</link>
+            <guid>https://partner.tiktokshop.com/docv2/page/6b12968baff98002d7758af2</guid>
+            <pubDate>Fri, 04 Dec 2026 10:34:18 GMT</pubDate>
+            <description><![CDATA[API Changelog｜Shop Performance Score & Product Score]]></description>
+            <content:encoded><![CDATA[API Changelog｜Shop Performance Score & Product Score]]></content:encoded>
+            <category>tiktok</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/tiktok.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - Significant OpenAPI Updates to Open Platform, Order and Payment]]></title>
+            <link>https://open.shopee.com/announcements/1662</link>
+            <guid>https://open.shopee.com/announcements/1662</guid>
+            <pubDate>Fri, 04 Dec 2026 09:54:40 GMT</pubDate>
+            <description><![CDATA[Significant OpenAPI Updates to Open Platform, Order and Payment]]></description>
+            <content:encoded><![CDATA[Significant OpenAPI Updates to Open Platform, Order and Payment]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [Action Required] Review Business & Contact Information on Shopee Open Platform]]></title>
+            <link>https://open.shopee.com/announcements/1661</link>
+            <guid>https://open.shopee.com/announcements/1661</guid>
+            <pubDate>Fri, 04 Dec 2026 08:55:19 GMT</pubDate>
+            <description><![CDATA[[Action Required] Review Business & Contact Information on Shopee Open Platform]]></description>
+            <content:encoded><![CDATA[[Action Required] Review Business & Contact Information on Shopee Open Platform]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[SHOPEE] - [BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.]]></title>
             <link>https://open.shopee.com/announcements/1660</link>
