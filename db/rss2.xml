@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Fri, 11 Dec 2026 05:00:45 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 22:42:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -17,6 +17,76 @@
         <category>shopee</category>
         <category>tiktok</category>
         <category>lazada</category>
+        <item>
+            <title><![CDATA[[SHOPEE] - [IMPORTANTE][Reforma Tributária] Validação do valor total da NF-e em 01/01/2027]]></title>
+            <link>https://open.shopee.com/announcements/1664</link>
+            <guid>https://open.shopee.com/announcements/1664</guid>
+            <pubDate>Fri, 11 Dec 2026 17:27:40 GMT</pubDate>
+            <description><![CDATA[[IMPORTANTE][Reforma Tributária] Validação do valor total da NF-e em 01/01/2027]]></description>
+            <content:encoded><![CDATA[[IMPORTANTE][Reforma Tributária] Validação do valor total da NF-e em 01/01/2027]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.]]></title>
+            <link>https://open.shopee.com/announcements/1679</link>
+            <guid>https://open.shopee.com/announcements/1679</guid>
+            <pubDate>Fri, 11 Dec 2026 15:40:11 GMT</pubDate>
+            <description><![CDATA[[BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.]]></description>
+            <content:encoded><![CDATA[[BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [VN] Pickup Code Display Update for Instant Delivery Self-designed AWBs]]></title>
+            <link>https://open.shopee.com/announcements/1678</link>
+            <guid>https://open.shopee.com/announcements/1678</guid>
+            <pubDate>Fri, 11 Dec 2026 10:33:47 GMT</pubDate>
+            <description><![CDATA[[VN] Pickup Code Display Update for Instant Delivery Self-designed AWBs]]></description>
+            <content:encoded><![CDATA[[VN] Pickup Code Display Update for Instant Delivery Self-designed AWBs]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - Significant OpenAPI Updates to Product, Order and FBS]]></title>
+            <link>https://open.shopee.com/announcements/1676</link>
+            <guid>https://open.shopee.com/announcements/1676</guid>
+            <pubDate>Fri, 11 Dec 2026 09:52:20 GMT</pubDate>
+            <description><![CDATA[Significant OpenAPI Updates to Product, Order and FBS]]></description>
+            <content:encoded><![CDATA[Significant OpenAPI Updates to Product, Order and FBS]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [TW][Important] Mandatory and Updated Product Attributes for Specific Categories]]></title>
+            <link>https://open.shopee.com/announcements/1677</link>
+            <guid>https://open.shopee.com/announcements/1677</guid>
+            <pubDate>Fri, 11 Dec 2026 09:37:57 GMT</pubDate>
+            <description><![CDATA[[TW][Important] Mandatory and Updated Product Attributes for Specific Categories]]></description>
+            <content:encoded><![CDATA[[TW][Important] Mandatory and Updated Product Attributes for Specific Categories]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [UPDATE]  [BR] New Rules for FBS Fiscal Document APIs – Date Postponed]]></title>
+            <link>https://open.shopee.com/announcements/1673</link>
+            <guid>https://open.shopee.com/announcements/1673</guid>
+            <pubDate>Fri, 11 Dec 2026 09:31:28 GMT</pubDate>
+            <description><![CDATA[[UPDATE]  [BR] New Rules for FBS Fiscal Document APIs – Date Postponed]]></description>
+            <content:encoded><![CDATA[[UPDATE]  [BR] New Rules for FBS Fiscal Document APIs – Date Postponed]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [MY] SPX AWB Label Update from HVI to SPH]]></title>
+            <link>https://open.shopee.com/announcements/1671</link>
+            <guid>https://open.shopee.com/announcements/1671</guid>
+            <pubDate>Fri, 11 Dec 2026 09:25:38 GMT</pubDate>
+            <description><![CDATA[[MY] SPX AWB Label Update from HVI to SPH]]></description>
+            <content:encoded><![CDATA[[MY] SPX AWB Label Update from HVI to SPH]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[SHOPEE] - [ATUALIZAÇÃO] Novas Regras nas APIs de Documentos Fiscais FBS – data adiada]]></title>
             <link>https://open.shopee.com/announcements/1672</link>

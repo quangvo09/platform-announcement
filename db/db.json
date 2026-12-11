@@ -1,6 +1,55 @@
 {
   "announcements": [
     {
+      "id": 1679,
+      "platform": "shopee",
+      "title": "[BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.",
+      "url": "https://open.shopee.com/announcements/1679",
+      "createdAt": 1797003611
+    },
+    {
+      "id": 1678,
+      "platform": "shopee",
+      "title": "[VN] Pickup Code Display Update for Instant Delivery Self-designed AWBs",
+      "url": "https://open.shopee.com/announcements/1678",
+      "createdAt": 1796985227
+    },
+    {
+      "id": 1677,
+      "platform": "shopee",
+      "title": "[TW][Important] Mandatory and Updated Product Attributes for Specific Categories",
+      "url": "https://open.shopee.com/announcements/1677",
+      "createdAt": 1796981877
+    },
+    {
+      "id": 1676,
+      "platform": "shopee",
+      "title": "Significant OpenAPI Updates to Product, Order and FBS",
+      "url": "https://open.shopee.com/announcements/1676",
+      "createdAt": 1796982740
+    },
+    {
+      "id": 1673,
+      "platform": "shopee",
+      "title": "[UPDATE]  [BR] New Rules for FBS Fiscal Document APIs – Date Postponed",
+      "url": "https://open.shopee.com/announcements/1673",
+      "createdAt": 1796981488
+    },
+    {
+      "id": 1671,
+      "platform": "shopee",
+      "title": "[MY] SPX AWB Label Update from HVI to SPH",
+      "url": "https://open.shopee.com/announcements/1671",
+      "createdAt": 1796981138
+    },
+    {
+      "id": 1664,
+      "platform": "shopee",
+      "title": "[IMPORTANTE][Reforma Tributária] Validação do valor total da NF-e em 01/01/2027",
+      "url": "https://open.shopee.com/announcements/1664",
+      "createdAt": 1797010060
+    },
+    {
       "id": 1672,
       "platform": "shopee",
       "title": "[ATUALIZAÇÃO] Novas Regras nas APIs de Documentos Fiscais FBS – data adiada",
