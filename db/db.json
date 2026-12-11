@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": 1672,
+      "platform": "shopee",
+      "title": "[ATUALIZAÇÃO] Novas Regras nas APIs de Documentos Fiscais FBS – data adiada",
+      "url": "https://open.shopee.com/announcements/1672",
+      "createdAt": 1796923029
+    },
+    {
       "id": 1663,
       "platform": "shopee",
       "title": "[Ação Necessária] Revise Dados Comerciais e de Contato na Shopee Open Platform",
