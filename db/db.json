@@ -1,6 +1,20 @@
 {
   "announcements": [
     {
+      "id": "6b1f8c5f33860102ab8c8ba2",
+      "platform": "tiktok",
+      "title": "Build and debug TikTok Shop integrations with TTS Open Toolkit",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b1f8c5f33860102ab8c8ba2",
+      "createdAt": 1797229705
+    },
+    {
+      "id": "6b1f574b91627502bbe15565",
+      "platform": "tiktok",
+      "title": "Analytics API Changelog | Promotions, Shop Rankings, Subscriptions, and Shop Tab",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b1f574b91627502bbe15565",
+      "createdAt": 1797216150
+    },
+    {
       "id": 1679,
       "platform": "shopee",
       "title": "[BR] Welcome! Guia para Novos Desenvolvedores: Principais fluxos e dúvidas.",
