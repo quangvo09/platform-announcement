@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Tue, 15 Dec 2026 05:56:24 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 01:49:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -17,6 +17,36 @@
         <category>tiktok</category>
         <category>shopee</category>
         <category>lazada</category>
+        <item>
+            <title><![CDATA[[TIKTOK] - Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets]]></title>
+            <link>https://partner.tiktokshop.com/docv2/page/6b2133652abcf402d2d86072</link>
+            <guid>https://partner.tiktokshop.com/docv2/page/6b2133652abcf402d2d86072</guid>
+            <pubDate>Tue, 15 Dec 2026 12:34:12 GMT</pubDate>
+            <description><![CDATA[Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets]]></description>
+            <content:encoded><![CDATA[Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets]]></content:encoded>
+            <category>tiktok</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/tiktok.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[TIKTOK] - Introducing Product Property Recommendations and Post-view Search APIs]]></title>
+            <link>https://partner.tiktokshop.com/docv2/page/6b212bfcb80a5502a57f1a57</link>
+            <guid>https://partner.tiktokshop.com/docv2/page/6b212bfcb80a5502a57f1a57</guid>
+            <pubDate>Tue, 15 Dec 2026 12:03:28 GMT</pubDate>
+            <description><![CDATA[Introducing Product Property Recommendations and Post-view Search APIs]]></description>
+            <content:encoded><![CDATA[Introducing Product Property Recommendations and Post-view Search APIs]]></content:encoded>
+            <category>tiktok</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/tiktok.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[TIKTOK] - For US Market: Introducing Shipping Evidence APIs]]></title>
+            <link>https://partner.tiktokshop.com/docv2/page/6b20e15e51bc9302ac8e0feb</link>
+            <guid>https://partner.tiktokshop.com/docv2/page/6b20e15e51bc9302ac8e0feb</guid>
+            <pubDate>Tue, 15 Dec 2026 06:43:15 GMT</pubDate>
+            <description><![CDATA[For US Market: Introducing Shipping Evidence APIs]]></description>
+            <content:encoded><![CDATA[For US Market: Introducing Shipping Evidence APIs]]></content:encoded>
+            <category>tiktok</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/tiktok.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[TIKTOK] - Finance  API Updates: Three new cost and adjustment fields in the Finance API]]></title>
             <link>https://partner.tiktokshop.com/docv2/page/6b1ff0e5b80a5502a57bd402</link>

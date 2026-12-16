@@ -1,6 +1,27 @@
 {
   "announcements": [
     {
+      "id": "6b2133652abcf402d2d86072",
+      "platform": "tiktok",
+      "title": "Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b2133652abcf402d2d86072",
+      "createdAt": 1797338052
+    },
+    {
+      "id": "6b212bfcb80a5502a57f1a57",
+      "platform": "tiktok",
+      "title": "Introducing Product Property Recommendations and Post-view Search APIs",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b212bfcb80a5502a57f1a57",
+      "createdAt": 1797336208
+    },
+    {
+      "id": "6b20e15e51bc9302ac8e0feb",
+      "platform": "tiktok",
+      "title": "For US Market: Introducing Shipping Evidence APIs",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b20e15e51bc9302ac8e0feb",
+      "createdAt": 1797316995
+    },
+    {
       "id": "6b1ff0e5b80a5502a57bd402",
       "platform": "tiktok",
       "title": "Finance  API Updates: Three new cost and adjustment fields in the Finance API",
