@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": "6b24c703d3712f02b48d448d",
+      "platform": "tiktok",
+      "title": "Introducing Search Rankings and Customer Needs APIs",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b24c703d3712f02b48d448d",
+      "createdAt": 1797572406
+    },
+    {
       "id": "6b2133652abcf402d2d86072",
       "platform": "tiktok",
       "title": "Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets",

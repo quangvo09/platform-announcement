@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Wed, 16 Dec 2026 01:49:50 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 06:03:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -17,6 +17,16 @@
         <category>tiktok</category>
         <category>shopee</category>
         <category>lazada</category>
+        <item>
+            <title><![CDATA[[TIKTOK] - Introducing Search Rankings and Customer Needs APIs]]></title>
+            <link>https://partner.tiktokshop.com/docv2/page/6b24c703d3712f02b48d448d</link>
+            <guid>https://partner.tiktokshop.com/docv2/page/6b24c703d3712f02b48d448d</guid>
+            <pubDate>Fri, 18 Dec 2026 05:40:06 GMT</pubDate>
+            <description><![CDATA[Introducing Search Rankings and Customer Needs APIs]]></description>
+            <content:encoded><![CDATA[Introducing Search Rankings and Customer Needs APIs]]></content:encoded>
+            <category>tiktok</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/tiktok.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[TIKTOK] - Introducing Shoppable Carousel APIs for Managing Shop Images and Photo Sets]]></title>
             <link>https://partner.tiktokshop.com/docv2/page/6b2133652abcf402d2d86072</link>
