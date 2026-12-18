@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Fri, 18 Dec 2026 13:31:05 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 22:33:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -14,9 +14,19 @@
             <link>https://github.com/quangvo09/platform-announcement</link>
         </image>
         <copyright>@2024</copyright>
+        <category>shopee</category>
         <category>lazada</category>
         <category>tiktok</category>
-        <category>shopee</category>
+        <item>
+            <title><![CDATA[[SHOPEE] - [IMPORTANTE] Obrigatoriedade NFe Canais Turbo - a partir 01/01/2027]]></title>
+            <link>https://open.shopee.com/announcements/1686</link>
+            <guid>https://open.shopee.com/announcements/1686</guid>
+            <pubDate>Fri, 18 Dec 2026 19:18:35 GMT</pubDate>
+            <description><![CDATA[[IMPORTANTE] Obrigatoriedade NFe Canais Turbo - a partir 01/01/2027]]></description>
+            <content:encoded><![CDATA[[IMPORTANTE] Obrigatoriedade NFe Canais Turbo - a partir 01/01/2027]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[TIKTOK] - TikTok Shop Affiliate APIs | New Capabilities and Use Cases]]></title>
             <link>https://partner.tiktokshop.com/docv2/page/6b2503d92abcf402d2debaf0</link>

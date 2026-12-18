@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": 1686,
+      "platform": "shopee",
+      "title": "[IMPORTANTE] Obrigatoriedade NFe Canais Turbo - a partir 01/01/2027",
+      "url": "https://open.shopee.com/announcements/1686",
+      "createdAt": 1797621515
+    },
+    {
       "id": 325188,
       "platform": "lazada",
       "title": "Sponsored Affiliate - Open API Launch Announcement",
