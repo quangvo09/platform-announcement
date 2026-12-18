@@ -1,6 +1,20 @@
 {
   "announcements": [
     {
+      "id": 325188,
+      "platform": "lazada",
+      "title": "Sponsored Affiliate - Open API Launch Announcement",
+      "url": "https://open.lazada.com/apps/announcement/detail?docId=325188",
+      "createdAt": 1797578014
+    },
+    {
+      "id": "6b2503d92abcf402d2debaf0",
+      "platform": "tiktok",
+      "title": "TikTok Shop Affiliate APIs | New Capabilities and Use Cases",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b2503d92abcf402d2debaf0",
+      "createdAt": 1797587995
+    },
+    {
       "id": "6b24c703d3712f02b48d448d",
       "platform": "tiktok",
       "title": "Introducing Search Rankings and Customer Needs APIs",

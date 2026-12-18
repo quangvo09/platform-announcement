@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Fri, 18 Dec 2026 06:03:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 13:31:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -14,9 +14,29 @@
             <link>https://github.com/quangvo09/platform-announcement</link>
         </image>
         <copyright>@2024</copyright>
+        <category>lazada</category>
         <category>tiktok</category>
         <category>shopee</category>
-        <category>lazada</category>
+        <item>
+            <title><![CDATA[[TIKTOK] - TikTok Shop Affiliate APIs | New Capabilities and Use Cases]]></title>
+            <link>https://partner.tiktokshop.com/docv2/page/6b2503d92abcf402d2debaf0</link>
+            <guid>https://partner.tiktokshop.com/docv2/page/6b2503d92abcf402d2debaf0</guid>
+            <pubDate>Fri, 18 Dec 2026 09:59:55 GMT</pubDate>
+            <description><![CDATA[TikTok Shop Affiliate APIs | New Capabilities and Use Cases]]></description>
+            <content:encoded><![CDATA[TikTok Shop Affiliate APIs | New Capabilities and Use Cases]]></content:encoded>
+            <category>tiktok</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/tiktok.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[LAZADA] - Sponsored Affiliate - Open API Launch Announcement]]></title>
+            <link>https://open.lazada.com/apps/announcement/detail?docId=325188</link>
+            <guid>https://open.lazada.com/apps/announcement/detail?docId=325188</guid>
+            <pubDate>Fri, 18 Dec 2026 07:13:34 GMT</pubDate>
+            <description><![CDATA[Sponsored Affiliate - Open API Launch Announcement]]></description>
+            <content:encoded><![CDATA[Sponsored Affiliate - Open API Launch Announcement]]></content:encoded>
+            <category>lazada</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/lazada.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[TIKTOK] - Introducing Search Rankings and Customer Needs APIs]]></title>
             <link>https://partner.tiktokshop.com/docv2/page/6b24c703d3712f02b48d448d</link>
