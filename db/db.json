@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": 1685,
+      "platform": "shopee",
+      "title": "Significant OpenAPI Updates to Affiliate Videos, Media Space",
+      "url": "https://open.shopee.com/announcements/1685",
+      "createdAt": 1797634411
+    },
+    {
       "id": 1686,
       "platform": "shopee",
       "title": "[IMPORTANTE] Obrigatoriedade NFe Canais Turbo - a partir 01/01/2027",

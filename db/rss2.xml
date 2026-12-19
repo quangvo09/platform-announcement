@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Fri, 18 Dec 2026 22:33:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 01:48:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -17,6 +17,16 @@
         <category>shopee</category>
         <category>lazada</category>
         <category>tiktok</category>
+        <item>
+            <title><![CDATA[[SHOPEE] - Significant OpenAPI Updates to Affiliate Videos, Media Space]]></title>
+            <link>https://open.shopee.com/announcements/1685</link>
+            <guid>https://open.shopee.com/announcements/1685</guid>
+            <pubDate>Fri, 18 Dec 2026 22:53:31 GMT</pubDate>
+            <description><![CDATA[Significant OpenAPI Updates to Affiliate Videos, Media Space]]></description>
+            <content:encoded><![CDATA[Significant OpenAPI Updates to Affiliate Videos, Media Space]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[SHOPEE] - [IMPORTANTE] Obrigatoriedade NFe Canais Turbo - a partir 01/01/2027]]></title>
             <link>https://open.shopee.com/announcements/1686</link>
