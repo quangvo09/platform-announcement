@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": "6b27d944a0c02d02d958829a",
+      "platform": "tiktok",
+      "title": "Diagnose and Optimize Product: New Optional size_charts Request Field",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b27d944a0c02d02d958829a",
+      "createdAt": 1797773723
+    },
+    {
       "id": 1685,
       "platform": "shopee",
       "title": "Significant OpenAPI Updates to Affiliate Videos, Media Space",
