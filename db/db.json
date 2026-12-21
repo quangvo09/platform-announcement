@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": 1681,
+      "platform": "shopee",
+      "title": "[IMPORTANT] [Tax Reform] NF-e Total Value Validation on 01/01/2027",
+      "url": "https://open.shopee.com/announcements/1681",
+      "createdAt": 1797858574
+    },
+    {
       "id": "6b27d944a0c02d02d958829a",
       "platform": "tiktok",
       "title": "Diagnose and Optimize Product: New Optional size_charts Request Field",
