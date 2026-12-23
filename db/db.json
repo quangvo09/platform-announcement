@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": "6b2b9b860416b202b7508146",
+      "platform": "tiktok",
+      "title": "For All Markets: Introducing Customer PII Masking and Field-Level Access",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b2b9b860416b202b7508146",
+      "createdAt": 1798020373
+    },
+    {
       "id": 1681,
       "platform": "shopee",
       "title": "[IMPORTANT] [Tax Reform] NF-e Total Value Validation on 01/01/2027",
