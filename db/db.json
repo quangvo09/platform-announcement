@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": "6b2e417c0416b202b7544e0d",
+      "platform": "tiktok",
+      "title": "TikTok Shop Affiliate sharing link APIs: one_link field deprecation",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b2e417c0416b202b7544e0d",
+      "createdAt": 1798193929
+    },
+    {
       "id": "6b2b9b860416b202b7508146",
       "platform": "tiktok",
       "title": "For All Markets: Introducing Customer PII Masking and Field-Level Access",
