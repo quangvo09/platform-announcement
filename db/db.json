@@ -1,6 +1,20 @@
 {
   "announcements": [
     {
+      "id": 1692,
+      "platform": "shopee",
+      "title": "Significant OpenAPI Updates for AR Region and Payment",
+      "url": "https://open.shopee.com/announcements/1692",
+      "createdAt": 1798425806
+    },
+    {
+      "id": "6b31dacddebea702becc4381",
+      "platform": "tiktok",
+      "title": "Update shipping for orders affected by UniUni pickup suspension",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b31dacddebea702becc4381",
+      "createdAt": 1798429466
+    },
+    {
       "id": "6b2e417c0416b202b7544e0d",
       "platform": "tiktok",
       "title": "TikTok Shop Affiliate sharing link APIs: one_link field deprecation",
