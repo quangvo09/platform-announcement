@@ -1,6 +1,27 @@
 {
   "announcements": [
     {
+      "id": 1742,
+      "platform": "shopee",
+      "title": "Atributo Inmetro para novas categorias - 04/01",
+      "url": "https://open.shopee.com/announcements/1742",
+      "createdAt": 1798484242
+    },
+    {
+      "id": "6b325d6c4691bc02d387144d",
+      "platform": "tiktok",
+      "title": "Recommend Category — explains why a listing has no suggested category",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b325d6c4691bc02d387144d",
+      "createdAt": 1798462853
+    },
+    {
+      "id": "6b325ca6debea702becd205e",
+      "platform": "tiktok",
+      "title": "Get Category Attributes adds cascade_type for conditional attribute requirements",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b325ca6debea702becd205e",
+      "createdAt": 1798462714
+    },
+    {
       "id": 1692,
       "platform": "shopee",
       "title": "Significant OpenAPI Updates for AR Region and Payment",
