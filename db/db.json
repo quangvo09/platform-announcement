@@ -1,6 +1,20 @@
 {
   "announcements": [
     {
+      "id": 1746,
+      "platform": "shopee",
+      "title": "[BR] [UPDATE] New Rules for FBS Fiscal Document APIs - January 11, 2027",
+      "url": "https://open.shopee.com/announcements/1746",
+      "createdAt": 1798547954
+    },
+    {
+      "id": 1745,
+      "platform": "shopee",
+      "title": "[ATUALIZAÇÃO] Novas Regras nas APIs de Documentos Fiscais FBS - 11/01/2027",
+      "url": "https://open.shopee.com/announcements/1745",
+      "createdAt": 1798546742
+    },
+    {
       "id": 1742,
       "platform": "shopee",
       "title": "Atributo Inmetro para novas categorias - 04/01",
