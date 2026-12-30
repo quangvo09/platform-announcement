@@ -1,6 +1,34 @@
 {
   "announcements": [
     {
+      "id": 1755,
+      "platform": "shopee",
+      "title": "[BR][IMPORTANT][Tax Reform] New NF-e Validation Date: January 12, 2027",
+      "url": "https://open.shopee.com/announcements/1755",
+      "createdAt": 1798657428
+    },
+    {
+      "id": 1754,
+      "platform": "shopee",
+      "title": "[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027",
+      "url": "https://open.shopee.com/announcements/1754",
+      "createdAt": 1798657183
+    },
+    {
+      "id": 1753,
+      "platform": "shopee",
+      "title": "[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027",
+      "url": "https://open.shopee.com/announcements/1753",
+      "createdAt": 1798657132
+    },
+    {
+      "id": 1744,
+      "platform": "shopee",
+      "title": "[OBRIGATÓRIO] Tabela de Medidas obrigatória para categorias de Moda via Open API",
+      "url": "https://open.shopee.com/announcements/1744",
+      "createdAt": 1798651265
+    },
+    {
       "id": 1751,
       "platform": "shopee",
       "title": "[BR] [IMPORTANT] Extension of Mandatory NF-e Integration for Instant Channels",

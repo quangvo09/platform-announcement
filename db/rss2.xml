@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Wed, 30 Dec 2026 16:42:41 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 22:35:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -17,6 +17,46 @@
         <category>shopee</category>
         <category>tiktok</category>
         <category>lazada</category>
+        <item>
+            <title><![CDATA[[SHOPEE] - [BR][IMPORTANT][Tax Reform] New NF-e Validation Date: January 12, 2027]]></title>
+            <link>https://open.shopee.com/announcements/1755</link>
+            <guid>https://open.shopee.com/announcements/1755</guid>
+            <pubDate>Wed, 30 Dec 2026 19:03:48 GMT</pubDate>
+            <description><![CDATA[[BR][IMPORTANT][Tax Reform] New NF-e Validation Date: January 12, 2027]]></description>
+            <content:encoded><![CDATA[[BR][IMPORTANT][Tax Reform] New NF-e Validation Date: January 12, 2027]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027]]></title>
+            <link>https://open.shopee.com/announcements/1754</link>
+            <guid>https://open.shopee.com/announcements/1754</guid>
+            <pubDate>Wed, 30 Dec 2026 18:59:43 GMT</pubDate>
+            <description><![CDATA[[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027]]></description>
+            <content:encoded><![CDATA[[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027]]></title>
+            <link>https://open.shopee.com/announcements/1753</link>
+            <guid>https://open.shopee.com/announcements/1753</guid>
+            <pubDate>Wed, 30 Dec 2026 18:58:52 GMT</pubDate>
+            <description><![CDATA[[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027]]></description>
+            <content:encoded><![CDATA[[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 12/01/2027]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [OBRIGATÓRIO] Tabela de Medidas obrigatória para categorias de Moda via Open API]]></title>
+            <link>https://open.shopee.com/announcements/1744</link>
+            <guid>https://open.shopee.com/announcements/1744</guid>
+            <pubDate>Wed, 30 Dec 2026 17:21:05 GMT</pubDate>
+            <description><![CDATA[[OBRIGATÓRIO] Tabela de Medidas obrigatória para categorias de Moda via Open API]]></description>
+            <content:encoded><![CDATA[[OBRIGATÓRIO] Tabela de Medidas obrigatória para categorias de Moda via Open API]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[SHOPEE] - [BR] [IMPORTANT] Extension of Mandatory NF-e Integration for Instant Channels]]></title>
             <link>https://open.shopee.com/announcements/1751</link>
