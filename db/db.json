@@ -1,6 +1,27 @@
 {
   "announcements": [
     {
+      "id": 1751,
+      "platform": "shopee",
+      "title": "[BR] [IMPORTANT] Extension of Mandatory NF-e Integration for Instant Channels",
+      "url": "https://open.shopee.com/announcements/1751",
+      "createdAt": 1798640393
+    },
+    {
+      "id": 1750,
+      "platform": "shopee",
+      "title": "[IMPORTANT][Tax Reform] New NF-e Validation Date: January 6, 2027",
+      "url": "https://open.shopee.com/announcements/1750",
+      "createdAt": 1798634357
+    },
+    {
+      "id": 1748,
+      "platform": "shopee",
+      "title": "[IMPORTANTE] Prorrogação integração obrigatória da NF-e canais Turbo/Instant",
+      "url": "https://open.shopee.com/announcements/1748",
+      "createdAt": 1798637451
+    },
+    {
       "id": 1749,
       "platform": "shopee",
       "title": "[ID] Mandatory Penetration Test Report Submission for Buyer PII Access",

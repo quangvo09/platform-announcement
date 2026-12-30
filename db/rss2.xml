@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Wed, 30 Dec 2026 08:50:48 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 16:42:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -17,6 +17,36 @@
         <category>shopee</category>
         <category>tiktok</category>
         <category>lazada</category>
+        <item>
+            <title><![CDATA[[SHOPEE] - [BR] [IMPORTANT] Extension of Mandatory NF-e Integration for Instant Channels]]></title>
+            <link>https://open.shopee.com/announcements/1751</link>
+            <guid>https://open.shopee.com/announcements/1751</guid>
+            <pubDate>Wed, 30 Dec 2026 14:19:53 GMT</pubDate>
+            <description><![CDATA[[BR] [IMPORTANT] Extension of Mandatory NF-e Integration for Instant Channels]]></description>
+            <content:encoded><![CDATA[[BR] [IMPORTANT] Extension of Mandatory NF-e Integration for Instant Channels]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [IMPORTANTE] Prorrogação integração obrigatória da NF-e canais Turbo/Instant]]></title>
+            <link>https://open.shopee.com/announcements/1748</link>
+            <guid>https://open.shopee.com/announcements/1748</guid>
+            <pubDate>Wed, 30 Dec 2026 13:30:51 GMT</pubDate>
+            <description><![CDATA[[IMPORTANTE] Prorrogação integração obrigatória da NF-e canais Turbo/Instant]]></description>
+            <content:encoded><![CDATA[[IMPORTANTE] Prorrogação integração obrigatória da NF-e canais Turbo/Instant]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[SHOPEE] - [IMPORTANT][Tax Reform] New NF-e Validation Date: January 6, 2027]]></title>
+            <link>https://open.shopee.com/announcements/1750</link>
+            <guid>https://open.shopee.com/announcements/1750</guid>
+            <pubDate>Wed, 30 Dec 2026 12:39:17 GMT</pubDate>
+            <description><![CDATA[[IMPORTANT][Tax Reform] New NF-e Validation Date: January 6, 2027]]></description>
+            <content:encoded><![CDATA[[IMPORTANT][Tax Reform] New NF-e Validation Date: January 6, 2027]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[SHOPEE] - [ID] Mandatory Penetration Test Report Submission for Buyer PII Access]]></title>
             <link>https://open.shopee.com/announcements/1749</link>
