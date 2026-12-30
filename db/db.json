@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": 1747,
+      "platform": "shopee",
+      "title": "[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 06/01/2027",
+      "url": "https://open.shopee.com/announcements/1747",
+      "createdAt": 1798572701
+    },
+    {
       "id": 1746,
       "platform": "shopee",
       "title": "[BR] [UPDATE] New Rules for FBS Fiscal Document APIs - January 11, 2027",

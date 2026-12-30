@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Tue, 29 Dec 2026 19:27:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 01:01:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -17,6 +17,16 @@
         <category>shopee</category>
         <category>tiktok</category>
         <category>lazada</category>
+        <item>
+            <title><![CDATA[[SHOPEE] - [IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 06/01/2027]]></title>
+            <link>https://open.shopee.com/announcements/1747</link>
+            <guid>https://open.shopee.com/announcements/1747</guid>
+            <pubDate>Tue, 29 Dec 2026 19:31:41 GMT</pubDate>
+            <description><![CDATA[[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 06/01/2027]]></description>
+            <content:encoded><![CDATA[[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 06/01/2027]]></content:encoded>
+            <category>shopee</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/shopee.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[SHOPEE] - [BR] [UPDATE] New Rules for FBS Fiscal Document APIs - January 11, 2027]]></title>
             <link>https://open.shopee.com/announcements/1746</link>
