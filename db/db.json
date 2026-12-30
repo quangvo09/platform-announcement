@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": 1749,
+      "platform": "shopee",
+      "title": "[ID] Mandatory Penetration Test Report Submission for Buyer PII Access",
+      "url": "https://open.shopee.com/announcements/1749",
+      "createdAt": 1798619894
+    },
+    {
       "id": 1747,
       "platform": "shopee",
       "title": "[IMPORTANTE][Reforma Tributária] Nova data de validação da NF-e: 06/01/2027",
