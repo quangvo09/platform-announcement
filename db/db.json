@@ -1,6 +1,20 @@
 {
   "announcements": [
     {
+      "id": "6b389a6c0416b202b766d983",
+      "platform": "tiktok",
+      "title": "Affiliate API Updates: Short URLs for product sharing links and deep links",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b389a6c0416b202b766d983",
+      "createdAt": 1798871702
+    },
+    {
+      "id": "6b3892a4be76fd02be3fd954",
+      "platform": "tiktok",
+      "title": "Finance API Updates: Order ID filtering and new transaction breakdown fields",
+      "url": "https://partner.tiktokshop.com/docv2/page/6b3892a4be76fd02be3fd954",
+      "createdAt": 1798869803
+    },
+    {
       "id": 1755,
       "platform": "shopee",
       "title": "[BR][IMPORTANT][Tax Reform] New NF-e Validation Date: January 12, 2027",

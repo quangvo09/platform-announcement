@@ -4,7 +4,7 @@
         <title>Platform Announcements</title>
         <link>https://github.com/quangvo09/platform-announcement</link>
         <description>Platform Announcements Feed</description>
-        <lastBuildDate>Wed, 30 Dec 2026 22:35:31 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 11:51:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>QuangVo</generator>
         <language>en</language>
@@ -14,9 +14,29 @@
             <link>https://github.com/quangvo09/platform-announcement</link>
         </image>
         <copyright>@2024</copyright>
-        <category>shopee</category>
         <category>tiktok</category>
+        <category>shopee</category>
         <category>lazada</category>
+        <item>
+            <title><![CDATA[[TIKTOK] - Affiliate API Updates: Short URLs for product sharing links and deep links]]></title>
+            <link>https://partner.tiktokshop.com/docv2/page/6b389a6c0416b202b766d983</link>
+            <guid>https://partner.tiktokshop.com/docv2/page/6b389a6c0416b202b766d983</guid>
+            <pubDate>Sat, 02 Jan 2027 06:35:02 GMT</pubDate>
+            <description><![CDATA[Affiliate API Updates: Short URLs for product sharing links and deep links]]></description>
+            <content:encoded><![CDATA[Affiliate API Updates: Short URLs for product sharing links and deep links]]></content:encoded>
+            <category>tiktok</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/tiktok.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[[TIKTOK] - Finance API Updates: Order ID filtering and new transaction breakdown fields]]></title>
+            <link>https://partner.tiktokshop.com/docv2/page/6b3892a4be76fd02be3fd954</link>
+            <guid>https://partner.tiktokshop.com/docv2/page/6b3892a4be76fd02be3fd954</guid>
+            <pubDate>Sat, 02 Jan 2027 06:03:23 GMT</pubDate>
+            <description><![CDATA[Finance API Updates: Order ID filtering and new transaction breakdown fields]]></description>
+            <content:encoded><![CDATA[Finance API Updates: Order ID filtering and new transaction breakdown fields]]></content:encoded>
+            <category>tiktok</category>
+            <enclosure url="https://raw.githubusercontent.com/quangvo09/platform-announcement/master/public/tiktok.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[SHOPEE] - [BR][IMPORTANT][Tax Reform] New NF-e Validation Date: January 12, 2027]]></title>
             <link>https://open.shopee.com/announcements/1755</link>
